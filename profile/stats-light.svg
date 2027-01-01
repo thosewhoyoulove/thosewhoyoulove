@@ -47,32 +47,32 @@
   
     <g>
       <rect x="286" y="92" width="15" height="74" rx="4" fill="#eaeef2" />
-      <rect x="286" y="92" width="15" height="74" rx="4" fill="#0969da" opacity="0.8" />
-      <text x="293.5" y="87" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#59636e">922</text>
-      <text x="293.5" y="181" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8c959f">&apos;22</text>
+      <rect x="286" y="112" width="15" height="54" rx="4" fill="#0969da" opacity="0.8" />
+      <text x="293.5" y="107" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#59636e">74</text>
+      <text x="293.5" y="181" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8c959f">&apos;23</text>
     </g>
     <g>
       <rect x="308" y="92" width="15" height="74" rx="4" fill="#eaeef2" />
-      <rect x="308" y="146" width="15" height="20" rx="4" fill="#0969da" opacity="0.8" />
-      <text x="315.5" y="141" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#59636e">74</text>
-      <text x="315.5" y="181" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8c959f">&apos;23</text>
+      <rect x="308" y="118" width="15" height="48" rx="4" fill="#0969da" opacity="0.8" />
+      <text x="315.5" y="113" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#59636e">58</text>
+      <text x="315.5" y="181" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8c959f">&apos;24</text>
     </g>
     <g>
       <rect x="330" y="92" width="15" height="74" rx="4" fill="#eaeef2" />
-      <rect x="330" y="148" width="15" height="18" rx="4" fill="#0969da" opacity="0.8" />
-      <text x="337.5" y="143" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#59636e">58</text>
-      <text x="337.5" y="181" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8c959f">&apos;24</text>
+      <rect x="330" y="92" width="15" height="74" rx="4" fill="#0969da" opacity="0.8" />
+      <text x="337.5" y="87" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#59636e">134</text>
+      <text x="337.5" y="181" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8c959f">&apos;25</text>
     </g>
     <g>
       <rect x="352" y="92" width="15" height="74" rx="4" fill="#eaeef2" />
-      <rect x="352" y="139" width="15" height="27" rx="4" fill="#0969da" opacity="0.8" />
-      <text x="359.5" y="134" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#59636e">134</text>
-      <text x="359.5" y="181" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8c959f">&apos;25</text>
+      <rect x="352" y="93" width="15" height="73" rx="4" fill="#0969da" opacity="0.8" />
+      <text x="359.5" y="88" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#59636e">130</text>
+      <text x="359.5" y="181" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8c959f">&apos;26</text>
     </g>
     <g>
       <rect x="374" y="92" width="15" height="74" rx="4" fill="#eaeef2" />
-      <rect x="374" y="139" width="15" height="27" rx="4" fill="#0891b2" opacity="1" />
-      <text x="381.5" y="134" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#59636e">130</text>
-      <text x="381.5" y="181" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8c959f">&apos;26</text>
+      <rect x="374" y="163" width="15" height="3" rx="4" fill="#0891b2" opacity="1" />
+      <text x="381.5" y="158" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#59636e">0</text>
+      <text x="381.5" y="181" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8c959f">&apos;27</text>
     </g>
 </svg>
